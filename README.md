@@ -6,13 +6,15 @@
 
 ## Is amzrkt[.]com a scam?
 
-**Yes, this is a scam.** The recall voicemail about order 118-364-51247853155 didn’t come from Amazon, and the promised refund isn’t real. If you interacted with this site in any way, visit the [How to Protect Yourself](#how-to-protect-yourself) section.
+**Yes, this is a scam.** The recall voicemail about order 118-364-51247853155 didn’t come from Amazon, and the promised refund isn’t real.
+
+This is **vishing**, a form of phishing that uses calls or voicemails to trick people into sharing sensitive information. If you interacted with this site in any way, visit the [How to Protect Yourself](#how-to-protect-yourself) section.
 
 ## What Happened
 
 > “Please stop using the item immediately.”
 
-At 8:01 a.m. Eastern on Christmas morning, I received a voicemail from someone claiming to be with the Amazon Safety Team. The caller gave me a 17-digit order number, spelled out a website and offered a full refund.
+At 8:01 a.m. EST on Christmas morning, I received a voicemail from someone claiming to be with the Amazon Safety Team. The caller gave me a 17-digit order number, spelled out a website and offered a full refund.
 
 In 37 seconds, they never told me **what I was supposed to stop using**.
 
@@ -27,7 +29,7 @@ So where would mine take me?
 
 ## How I Investigated It
 
-The registration record for `amzrkt[.]com`, the address in the voicemail, showed it was **about 12 hours old** when I got the call.
+I checked [Verisign’s registration record](https://rdap.verisign.com/com/v1/domain/amzrkt.com) for `amzrkt[.]com`, the address in the voicemail. The domain was registered at 8:02 p.m. EST on December 24, 2026. It was **about 12 hours old** when I got the call.
 
 I opened the site in an isolated virtual machine and used Burp Suite to record what my browser sent and received. **In Chrome’s normal desktop view, I ended up on Google.**
 
@@ -35,7 +37,7 @@ In Chrome’s mobile view, the same address showed a “Verify you are human” 
 
 ![The checkbox on amzrkt[.]com, the highlighted Location header in Burp and the imitation Amazon sign-in page on kklr[.]eu[.]cc.](assets/verification-to-signin.png)
 
-*Figure 2. The red box highlights the Location header that sent my browser from AMZRKT to KKLR.*
+<p align="center"><em>Figure 2. The red box highlights the Location header that sent my browser from AMZRKT to KKLR.</em></p>
 
 One click took me to `kklr[.]eu[.]cc`. The page looked like Amazon’s sign-in screen. I still had no idea which product I was supposed to stop using.
 
@@ -51,7 +53,7 @@ Burp also explained why I’d seen Google on my computer. AMZRKT sent the deskto
 
 ![AMZRKT sent the Windows desktop browser straight to Google. In mobile view, clicking the checkbox led to QSGPXY, KKLR or PUEEBC.](assets/redirect-map.png)
 
-*Figure 3. The dashed arrows show where the checkbox led on different visits.*
+<p align="center"><em>Figure 3. The dashed arrows show where the checkbox led on different visits.</em></p>
 
 ### A missing letter tied two sites together
 
@@ -71,7 +73,7 @@ On a second connection, I caught the browser and server playing **ping-pong**. M
 
 ![Burp WebSocket message 7 shows the browser sending ping at 12:14:20. Message 8 shows KKLR replying pong at 12:14:26.](assets/websocket-ping-pong.png)
 
-*Figure 4. Burp logged the browser’s ping and KKLR’s pong six seconds apart on the same WebSocket connection.*
+<p align="center"><em>Figure 4. Burp logged the browser’s ping and KKLR’s pong six seconds apart on the same WebSocket connection.</em></p>
 
 ### Who else got the same order number?
 
