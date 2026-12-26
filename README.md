@@ -16,9 +16,10 @@ At 8:01 a.m. Eastern on Christmas morning, I received a voicemail from someone c
 
 In 37 seconds, they never told me **what I was supposed to stop using**.
 
-<img src="assets/voicemail-screen.png" width="360" alt="December 25 voicemail at 8:01 AM. The phone transcript shows a recall warning, an order number and directions to visit amzrkt[.]com for a refund.">
-
-*Figure 1. My phone’s automatic transcript of the voicemail. I cropped out the caller ID.*
+<p align="center">
+  <img src="assets/voicemail-screen.png" width="360" alt="December 25 voicemail at 8:01 AM. The phone transcript shows a recall warning, an order number and directions to visit amzrkt[.]com for a refund.">
+</p>
+<p align="center"><em>Figure 1. My phone’s automatic transcript of the voicemail. I cropped out the caller ID.</em></p>
 
 I searched for the order number, `11836451247853155`. [Someone else had reported it](https://www.bbb.org/scamtracker/lookupscam/1491307) weeks earlier. Their voicemail sent them to a different website.
 
