@@ -89,11 +89,11 @@ I’ve defanged the addresses below. This table covers only what I observed in m
 
 | Indicator | Where I observed it |
 |---|---|
-| `amzrkt[.]com` | Voicemail address that redirected desktop visits to Google and served a verification page in mobile view |
+| `amzrkt[.]com` | Voicemail |
 | `qsgpxy[.]top` | First destination I recorded after clicking the checkbox on December 25 |
 | `kklr[.]eu[.]cc` | Imitation sign-in page and WebSocket traffic |
 | `pueebc[.]top` | December 26 redirects and 29 files shared with QSGPXY |
-| `43.172.38[.]49` | IP recorded for AMZRKT. Other domains used it too. Check the hostname and date before acting on a match. |
+| `43.172.38[.]49` | IP recorded for AMZRKT. |
 | JavaScript SHA-256 | `index-BLdpZAhG.js` on `qsgpxy[.]top` and `pueebc[.]top` — `4ec125ff880d0af7b3d048a158b71a959d64eadd56a5563150906d6e02dd61fd` |
 
 ## How to Protect Yourself
