@@ -31,7 +31,7 @@ So where would mine take me?
 
 I checked [Verisign’s registration record](https://rdap.verisign.com/com/v1/domain/amzrkt.com) for `amzrkt[.]com`, the address in the voicemail. The domain was registered at 8:02 p.m. EST on December 24, 2026. It was **about 12 hours old** when I got the call.
 
-I opened the site in an isolated virtual machine and used Burp Suite to record what my browser sent and received. **In Chrome’s normal desktop view, I ended up on Google.**
+I opened the site in an isolated virtual machine and used Burp Suite to record what my browser sent and received. **In Chrome’s normal desktop view, I ended up on Google.** Had I only visited the site from a desktop or laptop, I would have missed the fake Amazon sign-in page entirely.
 
 In Chrome’s mobile view, the same address showed a “Verify you are human” checkbox. I wanted to know what happened when I clicked it.
 
